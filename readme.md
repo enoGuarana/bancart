@@ -4,7 +4,7 @@
 
 ## 🎯 Sobre o Projeto
 
-O **Bancart** não é apenas um cardápio digital. É uma ferramenta de vendas projetada para resolver problemas reais de atendimento em estabelecimentos de alimentação. Ele elimina a necessidade de garçons para tirar pedidos simples, agiliza o fechamento de contas e aplica estratégias de **Neuromarketing** e **Gamificação** para aumentar o ticket médio.
+O **Bancart** é um protótipo de cardápio digital responsivo para pequenos restaurantes: o cliente filtra itens, monta um carrinho e prepara o pedido em uma mensagem de WhatsApp. Este repositório também contém módulos experimentais de caixa, estoque e comandas; consulte `requisitos.md` para separar o que está implementado do que ainda é necessário. O projeto não mede aumento de vendas ou ticket médio.
 
 ### ✨ Principais Funcionalidades
 
@@ -29,7 +29,7 @@ Este projeto é **"Plug & Play"**. Para utilizar em seu comércio ou de um clien
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/SEU-USUARIO/bancart-menu.git](https://github.com/SEU-USUARIO/bancart-menu.git)
+    git clone [https://github.com/enoGuarana/bancart.git](https://github.com/enoGuarana/bancart.git)
     ```
 
 2.  **Personalize o Cardápio:**
